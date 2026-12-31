@@ -1,4 +1,3 @@
-
 Selamat datang di portofolio GIS, penginderaan jauh, dan WebGIS interaktif saya.
 
 ## Proyek Pilihan
