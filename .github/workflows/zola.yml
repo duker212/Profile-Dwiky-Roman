@@ -1,5 +1,46 @@
-name: Publikasi Zola
+name: Build dan Deploy Zola
+
 on:
   push:
-    branches: [main]
-# Lanjutkan dengan job bangun situs dan deploy
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil isi repositori
+        uses: actions/checkout@v4
+
+      - name: Unduh Zola v0.23.6
+        run: |
+          curl -sSL https://github.com | tar -xz -C /usr/local/bin
+          zola --version
+
+      - name: Build situs
+        run: zola build
+
+      - name: Unggah hasil build ke Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publikasikan ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
