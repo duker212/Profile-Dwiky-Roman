@@ -1,56 +1,16 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ config.title }}</title>
-  <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
-</head>
-<body>
-  <div class="container">
-    <header class="hero">
-      <span class="badge">GIS &amp; WebGIS</span>
-      <h1>{{ config.title }}</h1>
-      <p class="subtitle">{{ config.description }}</p>
-    </header>
+{% extends "base.html" %}
 
-    <main>
-      {{ section.content | safe }}
+{% block content %}
+<h1>{{ section.title }}</h1>
+{{ section.content | safe }}
 
-      <h2>1. Keterjangkauan Aksesbilitas Pabrik Kelapa Sawit</h2>
-      <p>Peta analisis jangkauan waktu tempuh (20, 40, dan 60 menit) menuju lokasi pabrik kelapa sawit dengan opsi tampilan citra satelit.</p>
-      <div class="map-frame">
-        <iframe
-          src="https://duker212.github.io/Pabrik-Kelapa-Sawit-/"
-          title="Keterjangkauan Aksesbilitas Pabrik Kelapa Sawit"
-          loading="lazy"
-        ></iframe>
-      </div>
-      <p>
-        <a href="https://duker212.github.io/Pabrik-Kelapa-Sawit-/" target="_blank" rel="noopener">
-          Buka peta Pabrik Kelapa Sawit layar penuh &rarr;
-        </a>
-      </p>
-
-      <h2>2. Wilayah Pertambangan Rakyat (WPR) Kab. Belitung Timur</h2>
-      <p>Peta interaktif sebaran Wilayah Pertambangan Rakyat (WPR) di Kabupaten Belitung Timur.</p>
-      <div class="map-frame">
-        <iframe
-          src="https://duker212.github.io/WPR-Beltim/#9/-2.9898/108.2493"
-          title="Wilayah Pertambangan Rakyat (WPR) Kab. Belitung Timur"
-          loading="lazy"
-        ></iframe>
-      </div>
-      <p>
-        <a href="https://duker212.github.io/WPR-Beltim/#9/-2.9898/108.2493" target="_blank" rel="noopener">
-          Buka peta WPR Belitung Timur layar penuh &rarr;
-        </a>
-      </p>
-    </main>
-
-    <footer>
-      <p>&copy; {{ now() | date(format="%Y") }} {{ config.title }}</p>
-    </footer>
-  </div>
-</body>
-</html>
+<ul>
+  {% for page in section.pages %}
+  <li>
+    <a href="{{ page.permalink }}">{{ page.title }}</a>
+    {% if page.date %} — <small>{{ page.date }}</small>{% endif %}
+    {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endblock content %}
