@@ -1,1 +1,6 @@
-
+base_url = "https://github.io"
+title = "Portofolio GIS & WebGIS"
+description = "Portofolio pemetaan, analisis geospasial, dan WebGIS interaktif."
+default_language = "id"
+compile_sass = false
+build_search_index = false
