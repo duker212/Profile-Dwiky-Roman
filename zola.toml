@@ -1,4 +1,4 @@
-base_url = "base_url = "https://github.io"
+base_url = "https://github.io"
 title = "Portofolio GIS & WebGIS"
 description = "Portofolio pemetaan, analisis geospasial, dan WebGIS interaktif."
 default_language = "id"
