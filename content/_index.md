@@ -2,6 +2,8 @@
 title = "Dwiky Roman"
 +++
 
+<img src="https://drive.google.com/thumbnail?id=1pwDbHUCQr9dttBnR8qRvOC2j2HeM8F5i&sz=w1200" alt="Sampul Dwiky Roman" class="cover-photo">
+
 **Data & GIS Analyst | Remote Sensing, WebGIS & Spatial Automation**
 
 Mengubah data geospasial dan analitik menjadi *insight* visual serta solusi berbasis peta yang interaktif.
@@ -11,4 +13,7 @@ Mengubah data geospasial dan analitik menjadi *insight* visual serta solusi berb
 * **Data Analytics & Automation:** Python (GeoPandas, Pandas, NumPy, Matplotlib), R Studio, SPSS, Microsoft Excel & Power BI, Google Apps Script, AppSheet.
 * **Lainnya:** Analisis laporan keuangan emiten/ESG & pemetaan tematik pertambangan serta perkebunan.
 
-Lihat proyek WebGIS saya di [Peta Pabrik Kelapa Sawit](https://duker212.github.io/Pabrik-Kelapa-Sawit-/) atau kunjungi profil [GitHub](https://github.com/duker212).
+### Tautan & Portofolio
+* **WebGIS Demo:** [Peta Pabrik Kelapa Sawit](https://duker212.github.io/Pabrik-Kelapa-Sawit-/)
+* **GitHub:** [github.com/duker212](https://github.com/duker212)
+* **LinkedIn:** [linkedin.com/in/dwiky-roman-31433018b](https://www.linkedin.com/in/dwiky-roman-31433018b/)
