@@ -1,7 +1,6 @@
-<header>
-  <nav>
-    <a href="{{ get_url(path='@/_index.md') }}">Beranda</a>
-    <a href="https://www.linkedin.com/in/dwiky-roman-31433018b" target="_blank" rel="noopener noreferrer">Tentang Saya</a>
-    <a href="https://www.linkedin.com/in/dwiky-roman-31433018b" target="_blank" rel="noopener noreferrer">Hubungi</a>
-  </nav>
-</header>
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>{{ section.title }}</h1>
+  {{ section.content | safe }}
+{% endblock content %}
