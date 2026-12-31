@@ -1,3 +1,5 @@
-- uses: getzola/github-pages@066755243e69f508fd1a74739fbf1a65f656c790
-  with:
-    zola_version: v0.23.6
+name: Publikasi Zola
+on:
+  push:
+    branches: [main]
+# Lanjutkan dengan job bangun situs dan deploy
