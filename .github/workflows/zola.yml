@@ -23,8 +23,15 @@ jobs:
 
       - name: Unduh Zola v0.23.6
         run: |
-          curl -sSL https://github.com | tar -xz -C /usr/local/bin
+          VER="v0.23.6"
+          FILE="zola-${VER}-x86_64-unknown-linux-musl.tar.gz"
+          BASE="https://github.com"
+          curl -fSL "${BASE}/getzola/zola/releases/download/${VER}/${FILE}" -o /tmp/zola.tar.gz
+          tar -xzf /tmp/zola.tar.gz -C /usr/local/bin
+          rm /tmp/zola.tar.gz
           zola --version
+
+
 
       - name: Build situs
         run: zola build
