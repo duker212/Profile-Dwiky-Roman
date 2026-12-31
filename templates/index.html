@@ -4,14 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ config.title }}</title>
+  <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
 </head>
 <body>
-  <header>
-    <h1>{{ config.title }}</h1>
-    <p>{{ config.description }}</p>
-  </header>
-  <main>
-    {{ section.content | safe }}
-  </main>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">GIS &amp; WebGIS</span>
+      <h1>{{ config.title }}</h1>
+      <p class="subtitle">{{ config.description }}</p>
+    </header>
+
+    <main>
+      {{ section.content | safe }}
+    </main>
+
+    <footer>
+      <p>&copy; {{ now() | date(format="%Y") }} {{ config.title }}</p>
+    </footer>
+  </div>
 </body>
 </html>
