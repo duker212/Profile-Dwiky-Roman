@@ -12,15 +12,6 @@ Terbuka untuk diskusi proyek GIS, analitik data, maupun peluang karier penuh wak
 
 ### Kirim Pesan
 
-<form action="https://formspree.io/f/KODE_FORMSPREE_ANDA" method="POST" class="contact-form">
-  <label for="name">Nama</label>
-  <input type="text" id="name" name="name" placeholder="Nama Anda" required>
-
-  <label for="email">Email</label>
-  <input type="email" id="email" name="email" placeholder="nama@email.com" required>
-
-  <label for="message">Pesan</label>
-  <textarea id="message" name="message" rows="5" placeholder="Tulis pesan atau keperluan Anda di sini..." required></textarea>
-
-  <button type="submit">Kirim Pesan</button>
-</form>
+<div class="form-container">
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfXylH6RazL81AwbU13kZsinZLXqrfRNGCDFT-yRPcWOhwu0w/viewform?embedded=true" width="100%" height="895" frameborder="0" marginheight="0" marginwidth="0">Memuat…</iframe>
+</div>
