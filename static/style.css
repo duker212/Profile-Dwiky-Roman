@@ -40,6 +40,12 @@ header {
   text-decoration: none;
 }
 
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
 nav a {
   margin-left: 1.25rem;
   text-decoration: none;
@@ -50,6 +56,43 @@ nav a {
 
 nav a:hover {
   color: var(--accent);
+}
+
+/* Dropdown menu Portofolio */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--bg);
+  min-width: 170px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+  padding: 0.4rem 0;
+}
+
+.dropdown-content a {
+  display: block;
+  margin-left: 0;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.dropdown-content a:hover {
+  background-color: #f3f4f6;
+  color: var(--accent);
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
 }
 
 main h1 {
@@ -130,7 +173,3 @@ footer {
   margin: 0.75rem 0 2rem;
   display: block;
 }
-
-
-
-
