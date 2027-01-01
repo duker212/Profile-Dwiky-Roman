@@ -16,7 +16,12 @@ Mengubah data geospasial dan analitik menjadi *insight* visual serta solusi berb
 ### Pengalaman Magang (PPIT BIG)
 Pernah melaksanakan **Praktik Kerja Lapangan (PKL) / Magang** di **Pusat Pemetaan dan Integrasi Tematik (PPIT), Badan Informasi Geospasial (BIG)** pada **29 Januari 2024 s.d. 24 Mei 2024** (durasi 4 bulan) dengan fokus pada pemetaan mangrove, pengolahan data geospasial, dan validasi lapangan.
 
-* [Lihat Surat Keterangan PKL PPIT BIG (PDF)](https://drive.google.com/file/d/1hQ_HyrqSCsUYkMzrD10y0_ESFhcEblTO/view?usp=drivesdk)
+<div class="video-container">
+  <iframe src="https://drive.google.com/file/d/1hQ_HyrqSCsUYkMzrD10y0_ESFhcEblTO/preview" allowfullscreen></iframe>
+</div>
+
+* [Buka Surat Keterangan PKL PPIT BIG di Tab Baru (PDF)](https://drive.google.com/file/d/1hQ_HyrqSCsUYkMzrD10y0_ESFhcEblTO/view?usp=drivesdk)
+
 
 ### Pratinjau Portofolio (PDF / Presentasi)
 <div class="video-container">
