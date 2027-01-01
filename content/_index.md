@@ -2,16 +2,26 @@
 title = "Portofolio"
 +++
 
-Pilih kategori portofolio di bawah ini:
-
-* **[GIS & Pemetaan](https://duker212.github.io/Profile-Dwiky-Roman/portofolio/gis-pemetaan/)** — Peta tematik (JPG) dan video demonstrasi WebGIS & analisis spasial.
-* **[Data Science & Statistik](https://duker212.github.io/Profile-Dwiky-Roman/portofolio/data-science/)** — Eksperimen Google Colab, Google Apps Script, dan otomatisasi Google Spreadsheet.
-
 <img src="https://drive.google.com/thumbnail?id=1pwDbHUCQr9dttBnR8qRvOC2j2HeM8F5i&sz=w1200" alt="Sampul Dwiky Roman" class="cover-photo">
 
 **Data & GIS Analyst | Remote Sensing, WebGIS & Spatial Automation**
 
 Mengubah data geospasial dan analitik menjadi *insight* visual serta solusi berbasis peta yang interaktif.
+
+### Pilih Kategori Portofolio
+* **[GIS & Pemetaan](https://duker212.github.io/Profile-Dwiky-Roman/portofolio/gis-pemetaan/)** — Peta tematik (JPG) dan video demonstrasi WebGIS & analisis spasial.
+* **[Data Science & Statistik](https://duker212.github.io/Profile-Dwiky-Roman/portofolio/data-science/)** — Eksperimen Google Colab, Google Apps Script, dan otomatisasi Google Spreadsheet.
+* **[Sertifikat](https://duker212.github.io/Profile-Dwiky-Roman/sertifikat/)** — Kumpulan sertifikat pelatihan, bahasa, dan workshop.
+
+### Pengalaman Magang (PPIT BIG)
+Pernah melaksanakan **Praktik Kerja Lapangan (PKL) / Magang** di **Pusat Pemetaan dan Integrasi Tematik (PPIT), Badan Informasi Geospasial (BIG)** pada **29 Januari 2024 s.d. 24 Mei 2024** (durasi 4 bulan) dengan fokus pada pemetaan mangrove, pengolahan data geospasial, dan validasi lapangan.
+
+* [Lihat Surat Keterangan PKL PPIT BIG (PDF)](https://drive.google.com/file/d/1hQ_HyrqSCsUYkMzrD10y0_ESFhcEblTO/view?usp=drivesdk)
+
+### Pratinjau Portofolio (PDF / Presentasi)
+<div class="video-container">
+  <iframe src="https://drive.google.com/file/d/1hNwomg7Zm5X0HbeWwVfb4HSJKks627dp/preview" allowfullscreen></iframe>
+</div>
 
 ### Fokus Utama
 * **Geospatial & Remote Sensing:** QGIS, ArcGIS, Google Earth Engine (GEE), Sentinel-2, *Random Forest*, qgis2web, WebGIS.
