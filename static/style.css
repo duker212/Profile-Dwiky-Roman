@@ -220,6 +220,39 @@ footer {
   margin-top: 0.25rem;
 }
 
+.about-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 1.25rem;
+}
+
+.portrait-photo {
+  width: 240px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+}
+
+.about-text p:first-child {
+  margin-top: 0;
+}
+
+/* Responsif di layar HP: foto otomatis pindah ke atas & ke tengah */
+@media (max-width: 640px) {
+  .about-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portrait-photo {
+    width: 200px;
+  }
+}
+
 .contact-form button:hover {
   opacity: 0.9;
 }
