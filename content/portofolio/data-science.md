@@ -6,7 +6,7 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-## C. Data Science, Statistik & Otomatisasi Pipeline
+## Data Science, Statistik & Otomatisasi Pipeline
 
 ### 1. Benchmark Otomatisasi Konversi CSV ke Apache Parquet (Google Colab)
 * **Sumber Asli:** *Screen Recording 2026-12-19 033354.mp4*
