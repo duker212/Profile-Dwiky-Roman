@@ -253,6 +253,40 @@ footer {
   }
 }
 
+.about-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 1.25rem;
+}
+
+.about-layout img.portrait-photo {
+  width: 240px !important;
+  max-width: 100%;
+  height: auto !important;
+  object-fit: contain;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  display: block;
+}
+
+.about-text p:first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 640px) {
+  .about-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-layout img.portrait-photo {
+    width: 200px !important;
+  }
+}
+
+
 .contact-form button:hover {
   opacity: 0.9;
 }
