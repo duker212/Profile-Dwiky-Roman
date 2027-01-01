@@ -1,5 +1,6 @@
 +++
 title = "Portofolio"
+render = true
 +++
 
 Pilih kategori portofolio di bawah ini:
