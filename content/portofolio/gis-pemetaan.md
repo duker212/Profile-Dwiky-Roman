@@ -6,7 +6,7 @@ Kumpulan karya **pemetaan tematik (GIS & Remote Sensing)** dan **video demonstra
 
 ---
 
-## A. Peta Tematik & Analisis Spasial (JPG)
+## Peta Tematik & Analisis Spasial (JPG)
 
 ### 1. Peta Daerah Terdampak Banjir — Kecamatan Gantung
 * **Sumber Asli:** *Peta Banjir_Gantung.jpg* (Februari 2026)
@@ -48,7 +48,7 @@ Kumpulan karya **pemetaan tematik (GIS & Remote Sensing)** dan **video demonstra
 
 ---
 
-## B. Video Demonstrasi Pemetaan & WebGIS
+## Video Demonstrasi Pemetaan & WebGIS
 
 ### 1. Demo Pemetaan & Eksplorasi Spasial — Desember 2026
 * **Sumber Asli:** *Screen Recording 2026-12-28 132920.mp4*
