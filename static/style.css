@@ -122,5 +122,15 @@ footer {
   border: 0;
 }
 
+.portfolio-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 0.75rem 0 2rem;
+  display: block;
+}
+
+
 
 
