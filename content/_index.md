@@ -4,7 +4,7 @@ title = "Profile"
 
 <img src="https://drive.google.com/thumbnail?id=1pwDbHUCQr9dttBnR8qRvOC2j2HeM8F5i&sz=w1200" alt="Sampul Dwiky Roman" class="cover-photo">
 
-**Data & GIS Analyst | Remote Sensing, WebGIS & Spatial Automation**
+**Data & GIS Analyst | Remote Sensing, WebGIS & Automation **
 
 Mengubah data geospasial dan analitik menjadi *insight* visual serta solusi berbasis peta yang interaktif.
 
