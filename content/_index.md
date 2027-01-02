@@ -33,11 +33,11 @@ Pernah melaksanakan **Praktik Kerja Lapangan (PKL) / Magang** di **Pusat Pemetaa
   <canvas id="pdf-render"></canvas>
 </div>
 
-* [Unduh / Buka Portofolio di Tab Baru (PDF)](https://duker212.github.io/Profile-Dwiky-Roman/portofolio.pdf)
+* [Unduh / Buka Portofolio di Tab Baru (PDF)](https://drive.google.com/file/d/1hNwomg7Zm5X0HbeWwVfb4HSJKks627dp/view)
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
-  const url = "https://duker212.github.io/Profile-Dwiky-Roman/portofolio.pdf";
+  const url = "https://drive.google.com/uc?export=download&id=1hNwomg7Zm5X0HbeWwVfb4HSJKks627dp";
   pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
   let pdfDoc = null, pageNum = 1, pageRendering = false, pageNumPending = null;
@@ -85,6 +85,7 @@ Pernah melaksanakan **Praktik Kerja Lapangan (PKL) / Magang** di **Pusat Pemetaa
     renderPage(pageNum);
   });
 </script>
+
 
 ### Fokus Utama
 * **Geospatial & Remote Sensing:** QGIS, ArcGIS, Google Earth Engine (GEE), Sentinel-2, *Random Forest*, qgis2web, WebGIS.
