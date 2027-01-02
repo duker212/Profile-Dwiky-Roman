@@ -22,18 +22,18 @@ Pernah melaksanakan **Praktik Kerja Lapangan (PKL) / Magang** di **Pusat Pemetaa
 
 * [Buka Surat Keterangan PKL PPIT BIG di Tab Baru (PDF)](https://drive.google.com/file/d/1hQ_HyrqSCsUYkMzrD10y0_ESFhcEblTO/view?usp=drivesdk)
 
-### Pratinjau Portofolio (PDF)
+### Pratinjau Portofolio (22 Halaman)
 
 <div class="pdf-slider">
   <div class="pdf-controls">
     <button id="prev-page" type="button">&larr; Sebelumnya</button>
-    <span id="page-info">Halaman <span id="page-num">1</span> / <span id="page-count">-</span></span>
+    <span id="page-info">Halaman <span id="page-num">1</span> / <span id="page-count">22</span></span>
     <button id="next-page" type="button">Berikutnya &rarr;</button>
   </div>
   <canvas id="pdf-render"></canvas>
 </div>
 
-* [Unduh / Buka Portofolio di Tab Baru (PDF)](https://duker212.github.io/Profile-Dwiky-Roman/portofolio.pdf)
+* [Buka / Unduh Portofolio di Tab Baru (PDF)](https://drive.google.com/file/d/1hNwomg7Zm5X0HbeWwVfb4HSJKks627dp/view)
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
