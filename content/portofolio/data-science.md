@@ -9,8 +9,8 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 ## Data Science, Statistik & Otomatisasi Pipeline
 
 ### 1. Benchmark Otomatisasi Konversi CSV ke Apache Parquet (Google Colab)
-* **Sumber Asli:** *Screen Recording 2026-12-19 033354.mp4*
-* **Deskripsi:** Eksperimen konversi otomatis dataset CSV (26,73 KB) menjadi format kolumnar Apache Parquet (21 KB) dalam 1 detik menggunakan Google Colab untuk efisiensi penyimpanan dan kecepatan pemrosesan data.
+* **Tanggal:** 19 Desember 2026
+* **Deskripsi:** Eksperimen konversi otomatis dataset CSV (26,73 KB) menjadi format kolumnar Apache Parquet (21 KB) dalam 1 detik menggunakan Google Colab untuk meningkatkan efisiensi penyimpanan (~21% lebih hemat) serta mempercepat proses baca/tulis data pada *pipeline*.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1KiE7oGPbzkp_cnmfEX8LaYWXqMTekvDP/preview" allow="autoplay" allowfullscreen></iframe>
@@ -18,9 +18,9 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-### 2. Integrasi Data Science & Otomatisasi Spreadsheet — 9 Desember 2026
-* **Sumber Asli:** *Screen Recording 2026-12-09 161532.mp4*
-* **Deskripsi:** Demonstrasi pengolahan data dan statistik terintegrasi antara Google Colab, Google Apps Script, dan Google Sheets.
+### 2. Integrasi Data Science & Otomatisasi Spreadsheet
+* **Tanggal:** 9 Desember 2026
+* **Deskripsi:** Demonstrasi alur kerja pengolahan data dan analisis statistik yang terintegrasi penuh antara Google Colab, Google Apps Script, dan Google Sheets.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1xFUe8vNJrE3eAyLhzhezvdi6oSceWVQg/preview" allow="autoplay" allowfullscreen></iframe>
@@ -28,9 +28,9 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-### 3. Analisis Data & Scripting — 2 Desember 2026
-* **Sumber Asli:** *Screen Recording 2026-12-02 133622.mp4*
-* **Deskripsi:** Eksperimen pemrosesan data tabular dan otomatisasi laporan di lingkungan Google Workspace.
+### 3. Analisis Data Tabular & Scripting Otomatis
+* **Tanggal:** 2 Desember 2026
+* **Deskripsi:** Eksperimen pemrosesan data tabular serta otomatisasi pembuatan laporan terstruktur di lingkungan Google Workspace menggunakan *scripting*.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1JUJDlliRO3RBEq6SkhFGNevAA3KEWBxj/preview" allow="autoplay" allowfullscreen></iframe>
@@ -38,9 +38,9 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-### 4. Otomatisasi Pipeline Portofolio & Google Sheets — 20 November 2026
-* **Sumber Asli:** *Screen Recording 2026-11-20 151409.mp4*
-* **Deskripsi:** Demonstrasi pembaruan data otomatis, pengambilan harga real-time (`GOOGLEFINANCE`), dan pengelolaan dashboard portofolio menggunakan Google Apps Script.
+### 4. Otomatisasi Pipeline Portofolio & Google Sheets
+* **Tanggal:** 20 November 2026
+* **Deskripsi:** Demonstrasi pembaruan data otomatis, penarikan harga pasar *real-time* menggunakan formula `GOOGLEFINANCE`, dan pengelolaan dashboard portofolio terpadu dengan Google Apps Script.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1E2TFStArGQN3Qa4-mMd6N-Al6cff6fNr/preview" allow="autoplay" allowfullscreen></iframe>
@@ -48,29 +48,9 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-### 5. Otomatisasi Laporan PDF & Notifikasi Terjadwal — 17 November 2026 (Bagian 3)
-* **Sumber Asli:** *Screen Recording 2026-11-17 145812.mp4*
-* **Deskripsi:** Pengujian fitur otomatisasi laporan PDF berkala berbasis jadwal hari kerja dengan Google Apps Script.
-
-<div class="video-container">
-  <iframe src="https://drive.google.com/file/d/1YMplWxYaWWP3VM2vCVpQZHI43pIsl6b4/preview" allow="autoplay" allowfullscreen></iframe>
-</div>
-
----
-
-### 6. Validasi Formula `XLOOKUP` & Perhitungan Otomatis — 17 November 2026 (Bagian 2)
-* **Sumber Asli:** *Screen Recording 2026-11-17 145612.mp4*
-* **Deskripsi:** Demonstrasi pengambilan data dinamis lintas sheet dan perhitungan otomatis *unrealized gain/loss*.
-
-<div class="video-container">
-  <iframe src="https://drive.google.com/file/d/1VH7DwjFrqI80Udd98FZV7wbHc-gbkOe2/preview" allow="autoplay" allowfullscreen></iframe>
-</div>
-
----
-
-### 7. Arsitektur Dashboard & Pengarsipan CSV — 17 November 2026 (Bagian 1)
-* **Sumber Asli:** *Screen Recording 2026-11-17 130005.mp4*
-* **Deskripsi:** Demonstrasi struktur spreadsheet dan pencadangan otomatis ke format CSV untuk kebutuhan analisis lanjutan / *machine learning*.
+### 5. Arsitektur Dashboard & Pengarsipan CSV
+* **Tanggal:** 17 November 2026 *(Bagian 1 dari 3)*
+* **Deskripsi:** Demonstrasi perancangan struktur spreadsheet dan sistem pencadangan otomatis ke format CSV sebagai persiapan data untuk analisis lanjutan maupun *machine learning*.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1pFb3-I4ahgKL3EA2Fa9VLAlw0vn85pvD/preview" allow="autoplay" allowfullscreen></iframe>
@@ -78,9 +58,29 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-### 8. Pengolahan Data & Integrasi Spreadsheet — 16 November 2026
-* **Sumber Asli:** *Screen Recording 2026-11-16 135923.mp4*
-* **Deskripsi:** Sesi pengujian *workflow* otomatisasi spreadsheet dan pencatatan data terstruktur.
+### 6. Validasi Formula `XLOOKUP` & Perhitungan Otomatis
+* **Tanggal:** 17 November 2026 *(Bagian 2 dari 3)*
+* **Deskripsi:** Demonstrasi penarikan data dinamis lintas *sheet* menggunakan formula `XLOOKUP` serta otomatisasi perhitungan *unrealized gain/loss*.
+
+<div class="video-container">
+  <iframe src="https://drive.google.com/file/d/1VH7DwjFrqI80Udd98FZV7wbHc-gbkOe2/preview" allow="autoplay" allowfullscreen></iframe>
+</div>
+
+---
+
+### 7. Otomatisasi Laporan PDF & Notifikasi Terjadwal
+* **Tanggal:** 17 November 2026 *(Bagian 3 dari 3)*
+* **Deskripsi:** Pengujian fitur ekspor laporan PDF berkala dan pengiriman notifikasi otomatis berbasis jadwal hari kerja menggunakan Google Apps Script.
+
+<div class="video-container">
+  <iframe src="https://drive.google.com/file/d/1YMplWxYaWWP3VM2vCVpQZHI43pIsl6b4/preview" allow="autoplay" allowfullscreen></iframe>
+</div>
+
+---
+
+### 8. Pengolahan Data & Integrasi Spreadsheet
+* **Tanggal:** 16 November 2026
+* **Deskripsi:** Sesi pengujian *workflow* otomatisasi spreadsheet dan pencatatan data terstruktur untuk mendukung efisiensi pemantauan harian.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1qigtFbMRassc9uBOy-G9w2Mq5tOT7KTs/preview" allow="autoplay" allowfullscreen></iframe>
@@ -88,9 +88,9 @@ Kumpulan eksperimen, otomatisasi *pipeline* data, dan analisis statistik menggun
 
 ---
 
-### 9. Prototipe Awal Sistem Otomatisasi — 7 November 2026
-* **Sumber Asli:** *Screen Recording 2026-11-07 014526.mp4*
-* **Deskripsi:** Tahap awal perancangan sistem pencatatan dan otomatisasi berbasis Google Sheets dan Apps Script.
+### 9. Prototipe Awal Sistem Otomatisasi
+* **Tanggal:** 7 November 2026
+* **Deskripsi:** Tahap awal perancangan arsitektur sistem pencatatan transaksi dan otomatisasi berbasis Google Sheets serta Google Apps Script.
 
 <div class="video-container">
   <iframe src="https://drive.google.com/file/d/1gxkg7ovSShqEMqe6HBXThn_zpFfX9-je/preview" allow="autoplay" allowfullscreen></iframe>
