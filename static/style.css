@@ -291,3 +291,42 @@ footer {
   opacity: 0.9;
 }
 
+.pdf-slider {
+  margin-top: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  background: var(--bg);
+  text-align: center;
+}
+
+.pdf-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.pdf-controls button {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card-bg, #f8fafc);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.pdf-controls button:hover {
+  opacity: 0.85;
+}
+
+#pdf-render {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+}
